@@ -83,7 +83,7 @@ services:
       minio:
         condition: service_healthy
   trino:
-    image: trinodb/trino:408
+    image: trinodb/trino:471
 #    deploy:
 #      resources:
 #        limits:
@@ -106,7 +106,7 @@ services:
       minio:
         condition: service_healthy
   worker:
-    image: trinodb/trino:408
+    image: trinodb/trino:471
     container_name: worker
     volumes:
       - ./trino/worker_config.properties:/etc/trino/config.properties
